@@ -1,1 +1,1 @@
-Welcome to the gwstats wiki!
+Welcome to the manager wiki!
